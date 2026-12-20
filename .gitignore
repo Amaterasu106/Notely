@@ -1,0 +1,8 @@
+# Build artifacts & signing keys (never commit private keys)
+build/
+*.apk
+*.aab
+*.jks
+*.keystore
+*.class
+build_tools/creator_src.png
