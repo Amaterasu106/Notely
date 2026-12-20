@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Notely",
+    "id": "notely",
+    "description": "Bold, tactile, 100% offline-first Android notes app with Bento grid & list views, pastel note editor, interactive checklists, freehand sketch pad, draggable sticky-note board with push pins & washi tape, folders, tasks, reminders, and Obsidian Dark / Paper Light + Soft Bento / Outlined Neo themes. Zero ads, zero permissions.",
+    "icon": "https://raw.githubusercontent.com/Amaterasu106/Notely/main/assets/icon.png",
+    "repoUrl": "https://github.com/Amaterasu106/Notely",
+    "githubRepo": "Amaterasu106/Notely",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "codebergRepo": "",
+    "releaseKeyword": "apk",
+    "packageName": "com.amaterasu.notely",
+    "category": "Productivity",
+    "author": "Amaterasu106",
+    "downloadUrl": "",
+    "screenshots": [],
+    "platform": "Android"
+  }
+]
