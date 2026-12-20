@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notely</string>
+    <string name="creator_name">Amaterasu106</string>
+    <string name="creator_tagline">Full-Stack Shinobi &amp; Open-Source Builder</string>
+    <string name="creator_privacy">Open-source developer • Personal identity &amp; location kept private</string>
+    <string name="bmc_url">https://buymeacoffee.com/amaterasu_106</string>
+    <string name="github_url">https://github.com/Amaterasu106</string>
+    <string name="calc_url">https://github.com/Amaterasu106/ExpressiveCalc</string>
+    <string name="fintrack_url">https://github.com/Amaterasu106/FinTrackApp</string>
+</resources>
